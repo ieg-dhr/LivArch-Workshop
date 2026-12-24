@@ -20,7 +20,7 @@ Having this opportunity after discussing the importance of digital archiving in 
 
 ## Program
 
-The program is also available as a [PDF](https://seafile.rlp.net/f/2cde34b681af4c8aaedb/).
+The program is also available as a [PDF]({{ '/assets/pdf/IEG_LivArch_Workshop_Program.pdf' | relative_url }}).
 
 <div class="program" markdown="1">
 
