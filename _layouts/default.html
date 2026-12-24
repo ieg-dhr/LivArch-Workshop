@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en" }}">
+<html lang="{{ page.lang | default: site.lang | default: "en" }}">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,17 +7,25 @@
     <link rel="stylesheet" href="{{ '/assets/css/print.css' | relative_url }}" media="print">
     <link rel="icon" type="image/png" href="{{ '/assets/images/favicon.png' | relative_url }}">
 {% seo %}
+    {%- if page.translation %}
+    <link rel="alternate" hreflang="{{ page.lang }}" href="{{ page.url | absolute_url }}">
+    <link rel="alternate" hreflang="{% if page.lang == 'de' %}en{% else %}de{% endif %}" href="{{ page.translation | absolute_url }}">
+    {%- endif %}
     {% include head-custom.html %}
   </head>
 
   <body>
-    <a class="skip-link" href="#main_content">Skip to content</a>
+    <a class="skip-link" href="#main_content">{% if page.lang == 'de' %}Zum Inhalt springen{% else %}Skip to content{% endif %}</a>
     <div id="container">
       <div class="inner">
 
         <header>
           <h1>{{ page.title | default: site.title }}</h1>
+          {%- if page.url == '/' %}
           <p class="event-date">{{ site.event_date }}</p>
+          {%- else %}
+          <p class="event-date"><a href="{{ '/' | relative_url }}" lang="en">{{ site.title }}</a></p>
+          {%- endif %}
         </header>
 
         <main id="main_content">
@@ -25,11 +33,12 @@
         </main>
 
         <footer>
-          <div class="logos">
+          <div class="logos" lang="en">
             <a href="https://www.ieg-mainz.de/en/"><img src="{{ '/assets/images/ieg-logo2-small.png' | relative_url }}" alt="Leibniz Institute of European History (IEG)" width="182" height="80"></a>
           </div>
-          <p><a href="https://www.ieg-mainz.de/en/impressum-en-imprint-and-privacy/">Imprint and Privacy</a></p>
-          <p>This page is hosted on <a href="https://pages.github.com">GitHub Pages</a>.</p>
+          <p lang="en"><a href="{{ '/imprint/' | relative_url }}"{% if page.url == '/imprint/' %} aria-current="page"{% endif %}>Imprint</a> | <a href="{{ '/privacy/' | relative_url }}"{% if page.url == '/privacy/' %} aria-current="page"{% endif %}>Privacy</a></p>
+          <p lang="de"><a href="{{ '/impressum/' | relative_url }}"{% if page.url == '/impressum/' %} aria-current="page"{% endif %}>Impressum</a> | <a href="{{ '/datenschutz/' | relative_url }}"{% if page.url == '/datenschutz/' %} aria-current="page"{% endif %}>Datenschutz</a></p>
+          <p lang="en">This page is hosted on <a href="https://pages.github.com">GitHub Pages</a>.</p>
         </footer>
 
       </div>

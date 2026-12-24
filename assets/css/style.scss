@@ -171,6 +171,22 @@ main .people li {
   list-style: none;
 }
 
+/* Imprint and privacy pages */
+.legal {
+  h2 {
+    margin-top: 40px;
+    font-size: 23px;
+    hyphens: auto;
+  }
+
+  h3 {
+    margin: 24px 0 6px;
+    font-size: 18px;
+    line-height: 1.35;
+    color: $ink;
+  }
+}
+
 footer {
   margin-top: 56px;
   font-size: 14px;

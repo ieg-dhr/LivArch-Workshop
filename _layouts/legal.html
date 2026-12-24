@@ -1,0 +1,12 @@
+---
+layout: default
+---
+{%- comment %} Imprint and privacy pages. "translation" in the front matter is the address of the other language version. {% endcomment %}
+<div class="legal">
+  {%- if page.lang == 'de' %}
+  <p class="lang-switch"><a href="{{ page.translation | relative_url }}" lang="en" hreflang="en">English version</a></p>
+  {%- else %}
+  <p class="lang-switch"><a href="{{ page.translation | relative_url }}" lang="de" hreflang="de">Deutsche Fassung</a></p>
+  {%- endif %}
+  {{ content }}
+</div>
