@@ -25,7 +25,7 @@ Aufsichtsbehörde: Ministerium für Wissenschaft, Weiterbildung und Gesundheit d
 
 ## Verantwortlich für journalistisch-redaktionelle Inhalte gemäß § 18 Abs. 2 Medienstaatsvertrag (MStV)
 
-Th. Wübbena  
+Thorsten Wübbena  
 E-Mail: [digital@ieg-mainz.de](mailto:digital@ieg-mainz.de)  
 Anschrift wie oben
 

@@ -27,7 +27,7 @@ Supervisory authority: Rhineland-Palatinate Ministry of Science, Continuing Educ
 
 ## Responsible for journalistic and editorial content under Section 18(2) of the Interstate Media Treaty (Medienstaatsvertrag, MStV)
 
-Th. Wübbena  
+Thorsten Wübbena  
 Email: [digital@ieg-mainz.de](mailto:digital@ieg-mainz.de)  
 Address as above
 
