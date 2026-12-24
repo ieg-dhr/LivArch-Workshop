@@ -48,9 +48,9 @@ body {
   color: #000;
 }
 
-a {
-  font-weight: bold;
-  color: #d5000d;
+a,
+a:hover {
+  color: #8e1c3f;
 }
 
 header {
@@ -136,6 +136,7 @@ h1 {
 }
 
 h2 {
+  margin-top: 28px;
   margin-bottom: 8px;
   font-size: 22px;
   font-weight: bold;
@@ -167,7 +168,6 @@ h6 {
 
 p {
   margin-bottom: 20px;
-  font-weight: 300;
 }
 
 a {
@@ -195,11 +195,6 @@ ol li {
   list-style-position: inside;
   list-style: decimal;
   padding-left: 3px;
-}
-
-dl dd {
-  font-style: italic;
-  font-weight: 100;
 }
 
 footer {

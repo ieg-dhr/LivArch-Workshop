@@ -1,7 +1,23 @@
 title: The IEG LivArch Workshop
-description: January 30th 2025, 10-17h (CET)
-show_downloads: true
+tagline: January 30, 2025
+# Shown under the title at the top of the page
+event_date: January 30, 2025, 10 am – 5 pm (CET)
+# Used by search engines and link previews
+description: >-
+  Workshop of the Leibniz Institute of European History (IEG) on January 30, 2025:
+  scholars and archive initiatives discuss the digital archives that document
+  Russia's war against Ukraine.
+lang: en
+url: https://ieg-dhr.github.io
+baseurl: /LivArch-Workshop
 google_analytics:
 theme: jekyll-theme-tactile
 remote_theme: pages-themes/tactile@v0.2.0
-
+# Repository files that should not be published with the website
+exclude:
+  - README.md
+  - LICENSE
+  - docs/
+  - script/
+  - thumbnail.png
+  - jekyll-theme-tactile.gemspec
