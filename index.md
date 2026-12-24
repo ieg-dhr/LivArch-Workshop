@@ -29,7 +29,7 @@ The program is also available as a [PDF](https://seafile.rlp.net/f/2cde34b681af4
 
 Speakers
 : [Johannes Paulmann](https://www.ieg-mainz.de/en/person/paulmann/), IEG – Greetings from the IEG
-: [Peter Haslinger](https://www.herder-institut.de/en/institute/departments/directorate), Herder Institute – Greetings from the Herder Institute
+: [Peter Haslinger](https://www.herder-institut.de/de/institut/personen/prof-dr-peter-haslinger), Herder Institute – Greetings from the Herder Institute
 : [Ian Marino](https://www.ieg-mainz.de/en/person/marino/), IEG – Introduction and general information about the event
 
 ### <span class="time">10:20–12:15</span> Session 1: Monitoring digital archives in Ukraine
@@ -43,7 +43,7 @@ This session will focus on the broad spectrum of Ukrainian digital archives crea
 
 Speakers
 : [Taras Nazaruk](https://www.lvivcenter.org/en/team/taras-nazaruk-2/), Center for Urban History, Lviv
-: [Miglė Bareikytė](https://europeannewschool.eu/migle-bareikyte), European University Viadrina
+: [Miglė Bareikytė](https://www.mediacoop.uni-siegen.de/en/members/bareikyte-migle/), European University Viadrina
 : [Tugce Karatas](https://www.uni.lu/c2dh-en/people/tugce-karatas/), Luxembourg Centre for Contemporary and Digital History (C²DH)
 : Maksym Demydenko, [Ukraine War Archive](https://ukrainewararchive.org/eng/)
 
